@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cursor Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<canvas id="c"></canvas>
+
+<div id="hud">
+  <div class="hud-item">
+    <div class="hud-label">Score</div>
+    <div class="hud-value" id="scoreVal">0</div>
+  </div>
+  <span class="bracket">[</span>
+  <div class="hud-item">
+    <div class="hud-label">Length</div>
+    <div class="hud-value" id="lenVal">1</div>
+  </div>
+  <span class="bracket">]</span>
+  <div class="hud-item">
+    <div class="hud-label">Best</div>
+    <div class="hud-value" id="bestVal">0</div>
+  </div>
+</div>
+<div id="login-overlay">
+  <div class="login-box">
+    <div class="title" style="font-size: 40px;">ACCESS_GRANTED</div>
+    <div class="subtitle">Enter Credentials to Sync</div>
+    
+    <div class="input-group">
+      <input type="text" id="username" placeholder="USERNAME" autocomplete="off">
+      <input type="password" id="password" placeholder="PASSCODE" autocomplete="off">
+    </div>
+
+    <button class="start-btn" id="loginBtn">AUTHENTICATE</button>
+    <div id="login-msg"></div>
+  </div>
+</div>
+<div id="overlay">
+  <div class="title">SNAKE//</div>
+  <div class="subtitle">Cursor Tracking Edition</div>
+  <div class="info-box">
+    <div class="info-row">Move your <span>cursor</span> — snake follows</div>
+    <div class="info-row">Eat <span>glowing orbs</span> to grow</div>
+    <div class="info-row">Don't hit <span>yourself</span></div>
+    <div class="info-row">don't<span>stop the curser if stop then out</span></div>
+  </div>
+  <button class="start-btn" id="startBtn">INITIALIZE</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
